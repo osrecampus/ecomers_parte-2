@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap");
+
+
+:root{
+    --clr-main: #4b33a8;
+    --clr-main-dark: #29196b;
+    --clr-white: #eee;
+    --clr-grey: #e2e2e2;
+    --clr-red-: #961818 ;
+
+} 
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "rubik", sans-serif;
+}
+h1,h2.h3,h4,p,a,input,textarea,ul{
+    margin: 0;
+    padding: 0;
+}
+ul{
+    list-style-type:none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    display: grid;
+    grid-template-columns: ifr 4fr;
+    background-color: var(--clr-main);
+
+}
+.aside{
+    padding: 2rem;
+    color:var(--clr-main);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+    
+
+.logo {
+    font-weight: 400;
+    font-size: 1.3rem;
+    color:#961818 ;
+}
+.texto-footer{
+    color:var(--clr-main-dark);
+    font-size: 0.85rem;
+}
